@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themesteampunk",
+  "name": "Thème Steampunk",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Laiton, cuivre et rivets : des engrenages aux coins des panneaux, des barres en métal riveté. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "steampunk",
+      "name": "Steampunk",
+      "style": "steampunk",
+      "hue": 30,
+      "sat": 35,
+      "accent": "#d9a441",
+      "light": "#f0d6a0",
+      "third": "#b8653a",
+      "lift": 1.6,
+      "about": "Laiton, cuivre et rivets : des engrenages aux coins des panneaux, des barres en métal riveté."
+    }
+  ]
+}
