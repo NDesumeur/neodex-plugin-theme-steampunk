@@ -1,0 +1,3 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=steampunk] body{--barF:linear-gradient(0deg,#5a3a14,#7a4e1c 45%,#9a6828)}
+[data-style=steampunk] body::before{height:3px;background:#2a1806;box-shadow:none}

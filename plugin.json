@@ -1,7 +1,7 @@
 {
   "id": "neodex.themesteampunk",
   "name": "Thème Steampunk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#f0d6a0",
       "third": "#b8653a",
       "lift": 1.6,
-      "about": "Laiton, cuivre et rivets : des engrenages aux coins des panneaux, des barres en métal riveté."
+      "about": "Laiton, cuivre et rivets : des engrenages aux coins des panneaux, des barres en métal riveté.",
+      "css": "steampunk.css",
+      "taskbar": "steampunk-barre.css"
     }
   ]
 }
