@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themesteampunk",
   "repo": "NDesumeur/neodex-plugin-theme-steampunk",
-  "version": "1.0.0",
-  "sha256": "d970d310eaf6c539c2e09826c22fd68ebb05d36f85af37569f47748ab3f552e5",
-  "approvedAt": "2026-11-22T19:05:25.643Z",
+  "version": "1.1.0",
+  "sha256": "dd6cdb21c20dbafeb867def0e9a2815be79f991f777bc002a7b813f06ea54331",
+  "approvedAt": "2026-12-25T02:28:41.858Z",
   "neobase": ">=4.1.0",
-  "signature": "ZUxEEkION2Pcx6KtLwQZid8FpMDYo7zEkFL7eS/oywGW9hDDXIBEmj65+b/Gtt/PLyjDibQRt27h01EZeBBoBg=="
+  "signature": "JtnplyF2RLm4LS7TmEWIVgPXm0qcJuEXl46G0Qu+nsatH8EtPPq8qYxBIq6BsazloLmQ7XbYrRS+XyJ9vPYlCg=="
 }
